@@ -3,11 +3,10 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <meta name="description"
-        content="LifeLink: A Secure Infrastructure-Independent Emergency Communication System — TED University CMPE 491.">
+    content="LifeLink: A Secure Infrastructure-Independent Emergency Communication System — TED University CMPE 491.">
 
   <title>LifeLink | CMPE 491 Senior Project 1</title>
 
@@ -51,10 +50,10 @@
 
     .eyebrow {
       margin: 0 0 12px;
-      font-size: .84rem;
-      letter-spacing: .1em;
+      font-size: 0.84rem;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
-      opacity: .85;
+      opacity: 0.85;
     }
 
     .hero h1 {
@@ -66,7 +65,7 @@
 
     .hero h1 span {
       display: block;
-      font-size: .67em;
+      font-size: 0.67em;
       font-weight: 500;
       margin-top: 12px;
     }
@@ -90,14 +89,14 @@
     nav a {
       color: white;
       text-decoration: none;
-      font-size: .92rem;
+      font-size: 0.92rem;
     }
 
     nav a:hover {
       text-decoration: underline;
     }
 
-    /* MAIN */
+    /* MAIN CONTENT */
 
     main {
       max-width: 1060px;
@@ -110,7 +109,7 @@
       padding: 32px 36px;
       background: white;
       border-radius: 16px;
-      box-shadow: 0 3px 15px rgba(27,45,88,.045);
+      box-shadow: 0 3px 15px rgba(27,45,88,0.045);
       scroll-margin-top: 24px;
     }
 
@@ -162,7 +161,7 @@
     }
 
     .component p {
-      font-size: .96rem;
+      font-size: 0.96rem;
     }
 
     /* DELIVERABLES */
@@ -212,7 +211,7 @@
     .date {
       display: block;
       color: var(--muted);
-      font-size: .92rem;
+      font-size: 0.92rem;
       margin-bottom: 9px;
     }
 
@@ -229,13 +228,18 @@
       border: 1px solid #b6c9e6;
       color: var(--navy);
       background: #edf3ff;
-      font-size: .87rem;
+      font-size: 0.87rem;
       font-weight: 600;
       text-decoration: none;
     }
 
     .file-link:hover {
       background: #dce9ff;
+    }
+
+    .file-link:focus-visible {
+      outline: 3px solid var(--blue);
+      outline-offset: 2px;
     }
 
     .file-link.pending {
@@ -246,7 +250,7 @@
       cursor: default;
     }
 
-    /* DOI SECTION */
+    /* DOI */
 
     .doi-section {
       margin-top: 15px;
@@ -255,14 +259,14 @@
     }
 
     .doi-section h4 {
-      font-size: .92rem;
+      font-size: 0.92rem;
       margin-bottom: 5px;
     }
 
     .doi-section a {
       color: var(--blue);
       text-decoration: underline;
-      font-size: .94rem;
+      font-size: 0.94rem;
       overflow-wrap: anywhere;
     }
 
@@ -272,7 +276,7 @@
 
     .report-note {
       color: var(--muted);
-      font-size: .86rem;
+      font-size: 0.86rem;
       margin-top: 15px;
     }
 
@@ -285,7 +289,7 @@
     .semester-subtitle {
       color: var(--muted);
       margin-bottom: 13px;
-      font-size: .93rem;
+      font-size: 0.93rem;
     }
 
     .semester ul {
@@ -331,12 +335,13 @@
       text-align: center;
       padding: 0 20px 34px;
       color: var(--muted);
-      font-size: .9rem;
+      font-size: 0.9rem;
     }
 
     /* MOBILE */
 
     @media (max-width: 700px) {
+
       .hero {
         padding-top: 45px;
       }
@@ -415,18 +420,21 @@
       <h2>About the Project</h2>
 
       <p>
-        LifeLink is an emergency communication system designed
-        for situations where mobile networks and internet access
-        are unavailable, with earthquake rescue as its primary
-        scenario. The proposed system combines a low-power
-        wristband for help requests and pulse indications with
-        measurement-quality assessment, an offline messaging
-        channel, and a local gateway with a rescue-team dashboard.
-        The gateway is designed to authenticate and prioritize
-        messages, manage excessive traffic, and relay genuine
-        acknowledgments from the rescue team. Communication
-        relies on the project's local equipment rather than
-        mobile networks or internet access.
+        LifeLink is an emergency communication system
+        designed for situations where mobile networks
+        and internet access are unavailable, with
+        earthquake rescue as its primary scenario.
+        The proposed system combines a low-power
+        wristband for help requests and pulse indications
+        with measurement-quality assessment, an offline
+        messaging channel, and a local gateway with
+        a rescue-team dashboard. The gateway is designed
+        to authenticate and prioritize messages,
+        manage excessive traffic, and relay genuine
+        acknowledgments from the rescue team.
+        Communication relies on the project's local
+        equipment rather than mobile networks or
+        internet access.
       </p>
 
     </section>
@@ -434,6 +442,7 @@
     <!-- SYSTEM COMPONENTS -->
 
     <section id="components">
+
       <h2>System Components</h2>
 
       <div class="component-grid">
@@ -477,17 +486,19 @@
     <!-- PLANNED DELIVERABLES -->
 
     <section id="deliverables">
+
       <h2>Planned Deliverables</h2>
 
       <ul class="deliverables">
+
         <li>
           System requirements, architecture,
           and technical documentation.
         </li>
 
         <li>
-          A low-power wristband prototype
-          for help requests and pulse indications.
+          A low-power wristband prototype for
+          help requests and pulse indications.
         </li>
 
         <li>
@@ -508,21 +519,22 @@
           An integrated demonstration
           and evaluation report.
         </li>
+
       </ul>
+
     </section>
 
-    <!-- REPORTS AND BACKLOG -->
+    <!-- REPORTS AND BACKLOG VERSIONS -->
 
     <section id="reports">
 
       <h2>Reports &amp; Backlog Versions (D1–D8)</h2>
 
       <p class="section-note">
-        Official CMPE 491 deliverable schedule.
-        Available reports and backlog versions
-        can be accessed through the links below.
-        Future deliverables will be published
-        as they become available.
+        CMPE 491 project deliverables and published documents.
+        Available reports and backlog versions can be accessed
+        through the links below. Future deliverables will be
+        added as they become available.
       </p>
 
       <div class="report-list">
@@ -530,12 +542,12 @@
         <!-- D1 -->
 
         <article class="report">
+
           <div class="report-id">D1</div>
 
           <div>
             <h3>
-              Project Proposal and Initial
-              Literature Review
+              Project Proposal and Initial Literature Review
             </h3>
 
             <span class="date">
@@ -551,29 +563,27 @@
               </a>
             </div>
 
-            <!-- D1 DOI -->
             <div class="doi-section">
               <h4>DOI</h4>
-
               <a href="https://doi.org/10.5281/zenodo.23604495"
                  target="_blank"
                  rel="noopener noreferrer">
                 10.5281/zenodo.23604495
               </a>
             </div>
-
           </div>
+
         </article>
 
         <!-- D2 -->
 
         <article class="report">
+
           <div class="report-id">D2</div>
 
           <div>
             <h3>
-              Project Specifications and
-              Literature Review
+              Project Specifications and Literature Review
             </h3>
 
             <span class="date">
@@ -582,30 +592,29 @@
 
             <div class="files">
               <a class="file-link"
-                 href="reports/LifeLink_D2_Project_Specifications-4.pdf"
+                 href="reports/D2_Project_Specifications_and_Literature_Review.pdf"
                  target="_blank"
                  rel="noopener noreferrer">
                 View D2 Report ↗
               </a>
             </div>
 
-            <!-- D2 DOI -->
             <div class="doi-section">
               <h4>DOI</h4>
-
               <a href="https://doi.org/10.5281/zenodo.23604597"
                  target="_blank"
                  rel="noopener noreferrer">
                 10.5281/zenodo.23604597
               </a>
             </div>
-
           </div>
+
         </article>
 
         <!-- D3 -->
 
         <article class="report">
+
           <div class="report-id">D3</div>
 
           <div>
@@ -617,61 +626,79 @@
 
             <div class="files">
               <a class="file-link"
-                 href="reports/LifeLink_D3_Backlog_v1-2.pdf"
+                 href="reports/D3_Backlog_v1.pdf"
                  target="_blank"
                  rel="noopener noreferrer">
                 View Backlog v1 ↗
               </a>
             </div>
-
           </div>
+
         </article>
 
         <!-- D4 -->
 
         <article class="report">
+
           <div class="report-id">D4</div>
 
           <div>
-            <h3>Analysis Report</h3>
+            <h3>Project Analysis Report</h3>
 
             <span class="date">
-              Deadline: 20 November 2026
+              Deliverable Date: 27 November 2026
             </span>
 
             <div class="files">
-              <span class="file-link pending">
-                Awaiting upload
-              </span>
+              <a class="file-link"
+                 href="reports/D4_Analysis_Report.pdf"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                View D4 Report ↗
+              </a>
             </div>
 
+            <div class="doi-section">
+              <h4>DOI</h4>
+              <a href="https://doi.org/10.5281/zenodo.24603373"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                10.5281/zenodo.24603373
+              </a>
+            </div>
           </div>
+
         </article>
 
         <!-- D5 -->
 
         <article class="report">
+
           <div class="report-id">D5</div>
 
           <div>
             <h3>Updated Backlog — Version 2</h3>
 
             <span class="date">
-              Deadline: 20 November 2026
+              Deliverable Date: 27 November 2026
             </span>
 
             <div class="files">
-              <span class="file-link pending">
-                Awaiting upload
-              </span>
+              <a class="file-link"
+                 href="reports/D5_Backlog_v2.pdf"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                View D5 Backlog v2 ↗
+              </a>
             </div>
-
           </div>
+
         </article>
 
         <!-- D6 -->
 
         <article class="report">
+
           <div class="report-id">D6</div>
 
           <div>
@@ -686,13 +713,14 @@
                 Awaiting upload
               </span>
             </div>
-
           </div>
+
         </article>
 
         <!-- D7 -->
 
         <article class="report">
+
           <div class="report-id">D7</div>
 
           <div>
@@ -707,19 +735,19 @@
                 Awaiting upload
               </span>
             </div>
-
           </div>
+
         </article>
 
         <!-- D8 -->
 
         <article class="report">
+
           <div class="report-id">D8</div>
 
           <div>
             <h3>
-              Presentation, Poster and
-              Initial Demonstration
+              Presentation, Poster and Initial Demonstration
             </h3>
 
             <span class="date">
@@ -740,17 +768,17 @@
                 Demo: Awaiting upload
               </span>
             </div>
-
           </div>
+
         </article>
 
       </div>
 
       <p class="report-note">
-        Reports and backlog documents are provided
-        for academic documentation and project tracking.
-        Links become available as their corresponding
-        materials are published.
+        Reports and backlog documents are provided for
+        academic documentation and project tracking.
+        PDF links require the corresponding files to be
+        available in the repository's reports folder.
       </p>
 
     </section>
@@ -758,11 +786,15 @@
     <!-- PROJECT TIMELINE -->
 
     <section id="timeline">
+
       <h2>Project Timeline</h2>
 
       <div class="semester-grid">
 
+        <!-- SEMESTER 1 -->
+
         <article class="semester">
+
           <h3>Semester 1 — CMPE 491</h3>
 
           <p class="semester-subtitle">
@@ -771,10 +803,11 @@
           </p>
 
           <ul>
+
             <li>
               <strong>October 2026:</strong>
               Project proposal, specifications,
-              literature review, and initial
+              literature review and initial
               backlog (D1–D3).
             </li>
 
@@ -792,16 +825,21 @@
 
             <li>
               <strong>January 2027:</strong>
-              Presentation, poster, and initial
+              Presentation, poster and initial
               prototype demonstration (D8),
-              showing the basic flow from the
-              wristband through offline messaging
-              to the local gateway.
+              including the wristband,
+              offline messaging channel
+              and local gateway.
             </li>
+
           </ul>
+
         </article>
 
+        <!-- SEMESTER 2 -->
+
         <article class="semester">
+
           <h3>Semester 2</h3>
 
           <p class="semester-subtitle">
@@ -810,38 +848,43 @@
           </p>
 
           <ul>
+
             <li>
               Extend and refine the wristband,
-              messaging channel, local gateway,
+              messaging channel, local gateway
               and rescue-team dashboard.
             </li>
 
             <li>
-              Implement and improve authentication,
-              message prioritization, traffic
-              management and acknowledgment handling.
+              Improve authentication, message
+              prioritization, traffic management
+              and acknowledgment handling.
             </li>
 
             <li>
-              Integrate the components and perform
-              comprehensive functional, reliability,
-              and performance tests.
+              Integrate components and perform
+              comprehensive functional,
+              reliability and performance tests.
             </li>
 
             <li>
-              Evaluate results and prepare
+              Evaluate the results and prepare
               the final demonstration
               and project report.
             </li>
+
           </ul>
+
         </article>
 
       </div>
+
     </section>
 
     <!-- TEAM MEMBERS -->
 
     <section id="team">
+
       <h2>Team Members</h2>
 
       <ul class="team-members">
@@ -849,11 +892,13 @@
         <li>Mehmet Alp Vural</li>
         <li>İlayda Tsetsekos</li>
       </ul>
+
     </section>
 
-    <!-- SUPERVISION AND JURY -->
+    <!-- PROJECT SUPERVISION AND JURY -->
 
     <section id="jury">
+
       <h2>Project Supervision &amp; Jury</h2>
 
       <div class="jury-grid">
@@ -874,6 +919,7 @@
         </article>
 
       </div>
+
     </section>
 
   </main>
@@ -881,12 +927,9 @@
   <!-- FOOTER -->
 
   <footer>
-    TED University | Department of Computer Engineering
-    | CMPE 491 — Senior Project 1
-    <small style="display:block;margin-top:6px;">
-      © 2026 İlayda Tsetsekos, Mehmet Alp Vural, Alaettin Doğan.
-      All rights reserved.
-    </small>
+    TED University |
+    Department of Computer Engineering |
+    CMPE 491 — Senior Project 1
   </footer>
 
 </body>

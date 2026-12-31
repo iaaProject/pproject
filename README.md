@@ -40,6 +40,11 @@ Digital Object Identifiers (DOIs) on Zenodo.
 - **DOI:** [10.5281/zenodo.25841468](https://doi.org/10.5281/zenodo.25841468)
 - **PDF:** [View D6 Report](reports/D6_High_Level_Design_Report.pdf)
 
+### D7 — Updated Backlog, Version 3
+
+- **Deliverable Date:** 31 December 2026
+- **PDF:** [View D7 Backlog v3](reports/D7_Backlog_v3.pdf)
+
 ## Copyright
 
 © 2026 İlayda Tsetsekos, Mehmet Alp Vural, Alaettin Doğan. All rights reserved. See [LICENSE](LICENSE).

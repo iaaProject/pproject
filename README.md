@@ -34,6 +34,12 @@ Digital Object Identifiers (DOIs) on Zenodo.
 - **Deliverable Date:** 27 November 2026
 - **PDF:** [View D5 Backlog v2](reports/D5_Backlog_v2.pdf)
 
+### D6 — High-Level Design Report
+
+- **Deliverable Date:** 31 December 2026
+- **DOI:** [10.5281/zenodo.25841468](https://doi.org/10.5281/zenodo.25841468)
+- **PDF:** [View D6 Report](reports/D6_High_Level_Design_Report.pdf)
+
 ## Copyright
 
 © 2026 İlayda Tsetsekos, Mehmet Alp Vural, Alaettin Doğan. All rights reserved. See [LICENSE](LICENSE).
